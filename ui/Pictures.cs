@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -134,6 +134,35 @@ namespace Hearth.UI
             return Get(key, 320, delegate { return s.FetchExternal(url); });
         }
 
+        /// <summary>
+        /// Rotates and mirrors a decoded picture to match EXIF orientation tag 0x0112. Phones write the camera's
+        /// rotation there instead of turning the pixels, and GDI+ honours neither, so portrait photos arrived sideways.
+        /// </summary>
+        private static void ApplyOrientation(Bitmap bmp, Image source)
+        {
+            int orientation = 1;
+            try
+            {
+                System.Drawing.Imaging.PropertyItem tag = null;
+                foreach (int id in source.PropertyIdList)
+                {
+                    if (id == 0x0112) { tag = source.GetPropertyItem(0x0112); break; }
+                }
+                if (tag != null && tag.Value != null && tag.Value.Length >= 2) orientation = tag.Value[0];
+            }
+            catch (Exception) { return; } // no metadata, or a decoder that refuses it: leave the picture alone
+            switch (orientation)
+            {
+                case 2: bmp.RotateFlip(RotateFlipType.RotateNoneFlipX); break;
+                case 3: bmp.RotateFlip(RotateFlipType.Rotate180FlipNone); break;
+                case 4: bmp.RotateFlip(RotateFlipType.Rotate180FlipX); break;
+                case 5: bmp.RotateFlip(RotateFlipType.Rotate90FlipX); break;
+                case 6: bmp.RotateFlip(RotateFlipType.Rotate90FlipNone); break;
+                case 7: bmp.RotateFlip(RotateFlipType.Rotate270FlipX); break;
+                case 8: bmp.RotateFlip(RotateFlipType.Rotate270FlipNone); break;
+            }
+        }
+
         private delegate byte[] Fetcher();
 
         private static Image Get(string key, int maxSide, Fetcher fetch)
@@ -164,6 +193,9 @@ namespace Hearth.UI
                             g.InterpolationMode = InterpolationMode.HighQualityBicubic;
                             g.DrawImage(raw, 0, 0, nw, nh);
                         }
+                        // Phones store the picture upright in the pixels and put the camera's rotation in EXIF tag
+                        // 0x0112. GDI+ ignores it, so a photo taken in portrait came out lying on its side.
+                        ApplyOrientation(bmp, raw);
                         result = bmp;
                     }
                 }
@@ -190,3 +222,4 @@ namespace Hearth.UI
         }
     }
 }
+
