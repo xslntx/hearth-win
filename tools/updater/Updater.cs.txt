@@ -1,0 +1,142 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.Threading;
+
+// updater.exe: swaps a staged build of Hearth into the install folder after hearth.exe has exited.
+//   updater.exe --pid N --from STAGING --to INSTALL --exe hearth.exe --version X.Y.Z --log FILE [--relaunch-args "..."]
+// Waits for the process to end, keeps the files it replaces in INSTALL\previous, copies the staged files over (retrying files that are still
+// locked), starts the new exe with --selftest-version X.Y.Z (it must exit 0 within 10 seconds), and if that fails puts the previous files back.
+// Then it starts Hearth again. No admin rights are needed: it only writes where the user can. .NET 2.0, so it runs on Windows XP and later.
+internal static class Updater
+{
+    private static string logFile = "";
+
+    private static void Log(string s)
+    {
+        try
+        {
+            if (logFile.Length == 0) return;
+            Directory.CreateDirectory(Path.GetDirectoryName(logFile));
+            File.AppendAllText(logFile, DateTime.Now.ToString("yyyy-MM-ddTHH:mm:ss") + "  updater: " + s + "\r\n");
+        }
+        catch (Exception) { }
+    }
+
+    private static string Arg(string[] a, string name)
+    {
+        for (int i = 0; i < a.Length - 1; i++) if (a[i] == name) return a[i + 1];
+        return "";
+    }
+
+    private static List<string> Files(string root)
+    {
+        List<string> l = new List<string>();
+        Walk(root, root, l);
+        return l;
+    }
+
+    private static void Walk(string root, string dir, List<string> l)
+    {
+        foreach (string f in Directory.GetFiles(dir)) l.Add(f.Substring(root.Length).TrimStart('\\'));
+        foreach (string d in Directory.GetDirectories(dir))
+        {
+            if (string.Equals(Path.GetFileName(d), "previous", StringComparison.OrdinalIgnoreCase) && dir == root) continue;
+            Walk(root, d, l);
+        }
+    }
+
+    private static bool CopyWithRetry(string from, string to)
+    {
+        for (int i = 0; i < 40; i++)
+        {
+            try
+            {
+                Directory.CreateDirectory(Path.GetDirectoryName(to));
+                if (File.Exists(to)) File.SetAttributes(to, FileAttributes.Normal);
+                File.Copy(from, to, true);
+                return true;
+            }
+            catch (IOException) { Thread.Sleep(500); }      // still in use: wait for whatever holds it
+            catch (UnauthorizedAccessException) { Thread.Sleep(500); }
+        }
+        return false;
+    }
+
+    private static void Restore(string install, string previous, List<string> replaced)
+    {
+        foreach (string rel in replaced)
+        {
+            string saved = Path.Combine(previous, rel);
+            if (File.Exists(saved)) CopyWithRetry(saved, Path.Combine(install, rel));
+        }
+    }
+
+    private static int Main(string[] args)
+    {
+        logFile = Arg(args, "--log");
+        string from = Arg(args, "--from"), to = Arg(args, "--to"), exe = Arg(args, "--exe"), version = Arg(args, "--version"), relaunch = Arg(args, "--relaunch-args");
+        int pid;
+        int.TryParse(Arg(args, "--pid"), out pid);
+        Log("start: " + version + " from " + from + " into " + to);
+        if (from.Length == 0 || to.Length == 0 || exe.Length == 0 || !Directory.Exists(from)) { Log("bad arguments"); return 2; }
+        try
+        {
+            if (pid > 0)
+            {
+                try { Process.GetProcessById(pid).WaitForExit(60000); } catch (ArgumentException) { }
+            }
+            Thread.Sleep(300);
+            Directory.CreateDirectory(to);
+            string previous = Path.Combine(to, "previous");
+            if (Directory.Exists(previous)) Directory.Delete(previous, true);
+            Directory.CreateDirectory(previous);
+            List<string> newFiles = Files(from);
+            List<string> replaced = new List<string>();
+            // keep what is there now, then put the new files over it
+            foreach (string rel in Files(to)) if (newFiles.Contains(rel)) { CopyWithRetry(Path.Combine(to, rel), Path.Combine(previous, rel)); replaced.Add(rel); }
+            bool ok = true;
+            foreach (string rel in newFiles)
+            {
+                if (!CopyWithRetry(Path.Combine(from, rel), Path.Combine(to, rel))) { Log("could not replace " + rel + " (in use)"); ok = false; break; }
+            }
+            string target = Path.Combine(to, exe);
+            if (ok)
+            {
+                // the new exe must start and say it is the version that was promised
+                try
+                {
+                    ProcessStartInfo psi = new ProcessStartInfo(target, "--selftest-version " + version);
+                    psi.UseShellExecute = false;
+                    psi.CreateNoWindow = true;
+                    psi.WorkingDirectory = to;
+                    Process p = Process.Start(psi);
+                    if (!p.WaitForExit(10000)) { try { p.Kill(); } catch (Exception) { } ok = false; Log("the new build did not answer within 10 seconds"); }
+                    else if (p.ExitCode != 0) { ok = false; Log("the new build failed its start check (exit code " + p.ExitCode + ")"); }
+                }
+                catch (Exception ex) { ok = false; Log("the new build could not be started: " + ex.Message); }
+            }
+            if (!ok)
+            {
+                Log("rolling back to the previous version");
+                Restore(to, previous, replaced);
+                // files that did not exist before were new: leave them, they are not used by the old build
+            }
+            else Log("update installed");
+            try { Directory.Delete(from, true); } catch (Exception) { }
+            ProcessStartInfo run = new ProcessStartInfo(target, ok ? relaunch : relaunch);
+            run.UseShellExecute = false;
+            run.WorkingDirectory = to;
+            Process.Start(run);
+            Log("started " + target + (ok ? " (new)" : " (previous)"));
+            return ok ? 0 : 1;
+        }
+        catch (Exception ex)
+        {
+            Log("failed: " + ex.Message);
+            try { Process.Start(Path.Combine(to, exe)); } catch (Exception) { }
+            return 3;
+        }
+    }
+}

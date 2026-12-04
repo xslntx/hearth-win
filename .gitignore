@@ -1,0 +1,13 @@
+# private Microsoft / Windows Live Messenger artwork, never redistributed
+assets/luna.pak
+assets/pp.png
+assets/border-wlm.png
+assets/border-wlm@2x.png
+assets/nudge.wav
+
+# build output
+dist/
+bin/
+obj/
+*.user
+*.suo
