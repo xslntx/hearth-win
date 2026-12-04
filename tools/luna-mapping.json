@@ -1,0 +1,12104 @@
+{
+ "msn/framecaption/00": {
+  "svg": "editable-source-archive/window-variant-geometry/mincaption-msn-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "msn/framecaption/01": {
+  "svg": "editable-source-archive/window-variant-geometry/mincaption-msn-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "msn/framecaptionmin/00": {
+  "svg": "editable-source-archive/window-variant-geometry/smallcaption-msn-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "msn/framecaptionmin/01": {
+  "svg": "editable-source-archive/window-variant-geometry/smallcaption-msn-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "msn/framemaximized/00": {
+  "svg": "editable-source-archive/window-variant-geometry/maxcaption-msn-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "msn/framemaximized/01": {
+  "svg": "editable-source-archive/window-variant-geometry/maxcaption-msn-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "msn/frameleft/00": {
+  "svg": "svg/a409.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "msn-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/frameleft/01": {
+  "svg": "svg/a410.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "msn-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/frameright/00": {
+  "svg": "svg/a409.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "msn-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/frameright/01": {
+  "svg": "svg/a410.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "msn-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/framebottom/00": {
+  "svg": "svg/a409.svg",
+  "size": [
+   49,
+   5
+  ],
+  "id": "msn-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/framebottom/01": {
+  "svg": "svg/a410.svg",
+  "size": [
+   49,
+   5
+  ],
+  "id": "msn-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/captionbutton/00": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-normal.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/captionbutton/01": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-hot.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/captionbutton/02": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-pressed.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/captionbutton/03": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-disabled.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/captionbutton/04": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-inactive-normal.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/captionbutton/05": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-inactive-hot.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/captionbutton/06": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-inactive-pressed.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/captionbutton/07": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-msn-inactive-disabled.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/00": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-normal.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/01": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-hot.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/02": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-pressed.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/03": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-disabled.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/04": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-inactive-normal.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/05": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-inactive-hot.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/06": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-inactive-pressed.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/closebutton/07": {
+  "svg": "editable-source-archive/caption-buttons/msn-close-inactive-disabled.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "msn/minimizeglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/minimizeglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/minimizeglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/minimizeglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/minimizeglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/minimizeglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/minimizeglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/minimizeglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/minimizeglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/minimizeglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/minimizeglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/minimizeglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/maximizeglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/maximizeglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/maximizeglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/maximizeglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/maximizeglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "msn/restoreglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "msn/restoreglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "msn/restoreglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "msn/restoreglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/restoreglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "msn/closeglyph6/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph6/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph6/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph6/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph6/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph6/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph6/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph6/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "msn-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph9/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "msn-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "msn-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph19/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "msn-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/closeglyph23/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "msn-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "msn/button/00": {
+  "svg": "svg/a256.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-msn-pushbutton-normal",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "msn/button/01": {
+  "svg": "svg/a253.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-msn-pushbutton-hot",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "msn/button/02": {
+  "svg": "svg/a259.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-msn-pushbutton-pressed",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "msn/button/03": {
+  "svg": "svg/a251.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-msn-pushbutton-disabled",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "msn/button/04": {
+  "svg": "svg/a248.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-msn-pushbutton-defaulted",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "msn/checkbox13/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox13/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox16/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/checkbox25/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/00": {
+  "svg": "svg/a198.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/01": {
+  "svg": "svg/a195.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/02": {
+  "svg": "svg/a201.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/04": {
+  "svg": "svg/a208.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/05": {
+  "svg": "svg/a205.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/06": {
+  "svg": "svg/a211.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton13/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/00": {
+  "svg": "svg/a198.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/01": {
+  "svg": "svg/a195.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/02": {
+  "svg": "svg/a201.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/04": {
+  "svg": "svg/a208.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/05": {
+  "svg": "svg/a205.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/06": {
+  "svg": "svg/a211.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton16/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/00": {
+  "svg": "svg/a198.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/01": {
+  "svg": "svg/a195.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/02": {
+  "svg": "svg/a201.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/04": {
+  "svg": "svg/a208.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/05": {
+  "svg": "svg/a205.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/06": {
+  "svg": "svg/a211.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/radiobutton25/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-msn-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "msn/groupbox/00": {
+  "svg": "svg/a191.svg",
+  "size": [
+   22,
+   20
+  ],
+  "id": "dark-msn-button-groupbox-normal",
+  "sheet": [
+   22,
+   20
+  ]
+ },
+ "msn/scrollarrows/00": {
+  "svg": "svg/a322.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/01": {
+  "svg": "svg/a319.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/02": {
+  "svg": "svg/a325.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/03": {
+  "svg": "svg/a317.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/04": {
+  "svg": "svg/a322.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/05": {
+  "svg": "svg/a319.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/06": {
+  "svg": "svg/a325.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/07": {
+  "svg": "svg/a317.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/08": {
+  "svg": "svg/a311.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/09": {
+  "svg": "svg/a308.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/10": {
+  "svg": "svg/a314.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/11": {
+  "svg": "svg/a306.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/12": {
+  "svg": "svg/a311.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/13": {
+  "svg": "svg/a308.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/14": {
+  "svg": "svg/a314.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrows/15": {
+  "svg": "svg/a306.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-arrowbtn-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/00": {
+  "svg": "svg/a300.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/01": {
+  "svg": "svg/a297.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/02": {
+  "svg": "svg/a303.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/03": {
+  "svg": "svg/a295.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/04": {
+  "svg": "svg/a267.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/05": {
+  "svg": "svg/a264.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/06": {
+  "svg": "svg/a270.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/07": {
+  "svg": "svg/a262.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/08": {
+  "svg": "svg/a278.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/09": {
+  "svg": "svg/a275.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/10": {
+  "svg": "svg/a281.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/11": {
+  "svg": "svg/a273.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/12": {
+  "svg": "svg/a289.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/13": {
+  "svg": "svg/a286.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/14": {
+  "svg": "svg/a292.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphs/15": {
+  "svg": "svg/a284.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/00": {
+  "svg": "svg/a300.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/01": {
+  "svg": "svg/a297.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/02": {
+  "svg": "svg/a303.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/03": {
+  "svg": "svg/a295.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/04": {
+  "svg": "svg/a267.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/05": {
+  "svg": "svg/a264.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/06": {
+  "svg": "svg/a270.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/07": {
+  "svg": "svg/a262.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/08": {
+  "svg": "svg/a278.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/09": {
+  "svg": "svg/a275.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/10": {
+  "svg": "svg/a281.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/11": {
+  "svg": "svg/a273.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/12": {
+  "svg": "svg/a289.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/13": {
+  "svg": "svg/a286.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/14": {
+  "svg": "svg/a292.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollarrowglyphssmall/15": {
+  "svg": "svg/a284.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-msn-scrollbar-arrow-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshaftvertical/00": {
+  "svg": "svg/a349.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackvert-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshaftvertical/01": {
+  "svg": "svg/a349.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackvert-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshaftvertical/02": {
+  "svg": "svg/a351.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackvert-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshaftvertical/03": {
+  "svg": "svg/a347.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackvert-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshafthorizontal/00": {
+  "svg": "svg/a343.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackhorz-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshafthorizontal/01": {
+  "svg": "svg/a343.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackhorz-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshafthorizontal/02": {
+  "svg": "svg/a345.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackhorz-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollshafthorizontal/03": {
+  "svg": "svg/a343.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-msn-scrollbar-uppertrackhorz-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "msn/scrollthumbvertical/00": {
+  "svg": "svg/a369.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnvert-normal",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "msn/scrollthumbvertical/01": {
+  "svg": "svg/a366.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnvert-hot",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "msn/scrollthumbvertical/02": {
+  "svg": "svg/a372.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnvert-pressed",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "msn/scrollthumbvertical/03": {
+  "svg": "svg/a364.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnvert-disabled",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "msn/scrollthumbhorizontal/00": {
+  "svg": "svg/a358.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnhorz-normal",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "msn/scrollthumbhorizontal/01": {
+  "svg": "svg/a355.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnhorz-hot",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "msn/scrollthumbhorizontal/02": {
+  "svg": "svg/a361.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnhorz-pressed",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "msn/scrollthumbhorizontal/03": {
+  "svg": "svg/a353.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-msn-scrollbar-thumbbtnhorz-disabled",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "msn/scrollthumbgrippervertical/00": {
+  "svg": "svg/a338.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-grippervert-normal",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/scrollthumbgrippervertical/01": {
+  "svg": "svg/a336.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-grippervert-hot",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/scrollthumbgrippervertical/02": {
+  "svg": "svg/a341.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-grippervert-pressed",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/scrollthumbgrippervertical/03": {
+  "svg": "svg/a335.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-grippervert-disabled",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/scrollthumbgripperhorizontal/00": {
+  "svg": "svg/a330.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-gripperhorz-normal",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/scrollthumbgripperhorizontal/01": {
+  "svg": "svg/a328.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-gripperhorz-hot",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/scrollthumbgripperhorizontal/02": {
+  "svg": "svg/a333.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-gripperhorz-pressed",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/scrollthumbgripperhorizontal/03": {
+  "svg": "svg/a335.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-msn-scrollbar-gripperhorz-disabled",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "msn/resizegrip2/00": {
+  "svg": "svg/a409.svg",
+  "size": [
+   16,
+   17
+  ],
+  "id": "msn-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/resizegrip2/01": {
+  "svg": "svg/a410.svg",
+  "size": [
+   16,
+   17
+  ],
+  "id": "msn-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "msn/tabitem/00": {
+  "svg": "svg/a383.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitem/01": {
+  "svg": "svg/a380.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitem/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitem/03": {
+  "svg": "svg/a386.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitem/04": {
+  "svg": "svg/a377.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemtop/00": {
+  "svg": "svg/a383.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemtop/01": {
+  "svg": "svg/a380.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemtop/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemtop/03": {
+  "svg": "svg/a386.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemtop/04": {
+  "svg": "svg/a377.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemleft/00": {
+  "svg": "svg/a383.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemleft/01": {
+  "svg": "svg/a380.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemleft/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemleft/03": {
+  "svg": "svg/a386.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemleft/04": {
+  "svg": "svg/a377.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemright/00": {
+  "svg": "svg/a383.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemright/01": {
+  "svg": "svg/a380.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemright/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemright/03": {
+  "svg": "svg/a386.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemright/04": {
+  "svg": "svg/a377.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemboth/00": {
+  "svg": "svg/a383.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemboth/01": {
+  "svg": "svg/a380.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemboth/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemboth/03": {
+  "svg": "svg/a386.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabitemboth/04": {
+  "svg": "svg/a377.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-msn-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabpaneedge/00": {
+  "svg": "svg/a383.svg",
+  "size": [
+   48,
+   48
+  ],
+  "id": "dark-msn-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/tabbackground/00": {
+  "svg": "svg/a383.svg",
+  "size": [
+   10,
+   600
+  ],
+  "id": "dark-msn-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "msn/progresstrack/00": {
+  "svg": "svg/a485.svg",
+  "size": [
+   9,
+   19
+  ],
+  "id": "msn-progress-bar-light",
+  "sheet": [
+   9,
+   19
+  ]
+ },
+ "msn/progresschunk/00": {
+  "svg": "svg/a489.svg",
+  "size": [
+   10,
+   12
+  ],
+  "id": "msn-progress-chunk-light",
+  "sheet": [
+   10,
+   12
+  ]
+ },
+ "msn/progresstrackvert/00": {
+  "svg": "svg/a487.svg",
+  "size": [
+   19,
+   9
+  ],
+  "id": "msn-progress-barvert-light",
+  "sheet": [
+   19,
+   9
+  ]
+ },
+ "msn/progresschunkvert/00": {
+  "svg": "svg/a495.svg",
+  "size": [
+   12,
+   10
+  ],
+  "id": "msn-progress-chunkvert-light",
+  "sheet": [
+   12,
+   10
+  ]
+ },
+ "msn/statusbackground/00": {
+  "svg": "svg/a729.svg",
+  "size": [
+   68,
+   15
+  ],
+  "id": "msn-status-pane-light",
+  "sheet": [
+   3,
+   15
+  ]
+ },
+ "msn/statuspane/00": {
+  "svg": "svg/a729.svg",
+  "size": [
+   3,
+   15
+  ],
+  "id": "msn-status-pane-light",
+  "sheet": [
+   3,
+   15
+  ]
+ },
+ "msn/listviewheader/00": {
+  "svg": "svg/a821.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "msn-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "msn/listviewheader/01": {
+  "svg": "svg/a821.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "msn-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "msn/listviewheader/02": {
+  "svg": "svg/a822.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "msn-dark-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "msn/listviewheader/03": {
+  "svg": "svg/a822.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "msn-dark-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "msn/listviewheader/04": {
+  "svg": "svg/a821.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "msn-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "msn/listviewheaderbackground/00": {
+  "svg": "svg/a821.svg",
+  "size": [
+   1,
+   17
+  ],
+  "id": "msn-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "msn/startbutton/00": {
+  "svg": "svg/a713.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "msn-start-assembled-normal",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "msn/startbutton/01": {
+  "svg": "svg/a710.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "msn-start-assembled-hot",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "msn/startbutton/02": {
+  "svg": "svg/a716.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "msn-start-assembled-pressed",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "msn/taskbarbackground/00": {
+  "svg": "svg/a769.svg",
+  "size": [
+   50,
+   28
+  ],
+  "id": "msn-taskbar-normal",
+  "sheet": [
+   50,
+   28
+  ]
+ },
+ "msn/taskbartray/00": {
+  "svg": "svg/a974.svg",
+  "size": [
+   110,
+   28
+  ],
+  "id": "msn-tray-normal",
+  "sheet": [
+   110,
+   28
+  ]
+ },
+ "msn/taskbandbutton/00": {
+  "svg": "svg/a757.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "msn-task-button-normal",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "msn/taskbandbutton/01": {
+  "svg": "svg/a751.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "msn-task-button-hot",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "msn/taskbandbutton/02": {
+  "svg": "svg/a763.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "msn-task-button-pressed",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "msn/taskbandbutton/03": {
+  "svg": "svg/a745.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "msn-task-button-disabled",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "msn/taskbandbutton/04": {
+  "svg": "svg/a763.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "msn-task-button-checked",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "msn/taskbandbutton/05": {
+  "svg": "svg/a745.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "msn-task-button-hotchecked",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "msn/combobutton/00": {
+  "svg": "svg/a233.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-msn-combobox-dropdownbutton-normal",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/combobutton/01": {
+  "svg": "svg/a230.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-msn-combobox-dropdownbutton-hot",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/combobutton/02": {
+  "svg": "svg/a236.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-msn-combobox-dropdownbutton-pressed",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/combobutton/03": {
+  "svg": "svg/a228.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-msn-combobox-dropdownbutton-disabled",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/fieldoutlineblue/00": {
+  "svg": "svg/a396.svg",
+  "size": [
+   14,
+   7
+  ],
+  "id": "msn-edit-edittext-normal",
+  "sheet": [
+   80,
+   23
+  ]
+ },
+ "msn/spinbuttonbackgrounddown/00": {
+  "svg": "svg/a636.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.down-normal-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/spinbuttonbackgrounddown/01": {
+  "svg": "svg/a630.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.down-hot-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/spinbuttonbackgrounddown/02": {
+  "svg": "svg/a642.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.down-pressed-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/spinbuttonbackgrounddown/03": {
+  "svg": "svg/a628.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.down-disabled-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/spinbuttonbackgroundup/00": {
+  "svg": "svg/a678.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.up-normal-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/spinbuttonbackgroundup/01": {
+  "svg": "svg/a672.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.up-hot-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/spinbuttonbackgroundup/02": {
+  "svg": "svg/a684.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.up-pressed-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/spinbuttonbackgroundup/03": {
+  "svg": "svg/a669.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "msn-spin.up-disabled-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "msn/separator/00": {
+  "svg": "svg/a614.svg",
+  "size": [
+   8,
+   5
+  ],
+  "id": "msn-light-seam",
+  "sheet": [
+   444,
+   2
+  ]
+ },
+ "olive/framecaption/00": {
+  "svg": "editable-source-archive/window-variant-geometry/mincaption-olive-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "olive/framecaption/01": {
+  "svg": "editable-source-archive/window-variant-geometry/mincaption-olive-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "olive/framecaptionmin/00": {
+  "svg": "editable-source-archive/window-variant-geometry/smallcaption-olive-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "olive/framecaptionmin/01": {
+  "svg": "editable-source-archive/window-variant-geometry/smallcaption-olive-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "olive/framemaximized/00": {
+  "svg": "editable-source-archive/window-variant-geometry/maxcaption-olive-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "olive/framemaximized/01": {
+  "svg": "editable-source-archive/window-variant-geometry/maxcaption-olive-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "olive/frameleft/00": {
+  "svg": "svg/a411.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "olive-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/frameleft/01": {
+  "svg": "svg/a412.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "olive-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/frameright/00": {
+  "svg": "svg/a411.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "olive-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/frameright/01": {
+  "svg": "svg/a412.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "olive-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/framebottom/00": {
+  "svg": "svg/a411.svg",
+  "size": [
+   49,
+   5
+  ],
+  "id": "olive-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/framebottom/01": {
+  "svg": "svg/a412.svg",
+  "size": [
+   49,
+   5
+  ],
+  "id": "olive-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/captionbutton/00": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-normal.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/captionbutton/01": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-hot.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/captionbutton/02": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-pressed.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/captionbutton/03": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-disabled.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/captionbutton/04": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-inactive-normal.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/captionbutton/05": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-inactive-hot.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/captionbutton/06": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-inactive-pressed.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/captionbutton/07": {
+  "svg": "editable-source-archive/caption-face-material/caption-face-olive-inactive-disabled.svg",
+  "size": [
+   21,
+   21
+  ]
+ },
+ "olive/closebutton/00": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/closebutton/01": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/closebutton/02": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/closebutton/03": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/closebutton/04": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/closebutton/05": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/closebutton/06": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/closebutton/07": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "olive-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "olive/minimizeglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/minimizeglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/minimizeglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/minimizeglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/minimizeglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/minimizeglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/minimizeglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/minimizeglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/minimizeglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/minimizeglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/minimizeglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/minimizeglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/maximizeglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/maximizeglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/maximizeglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/maximizeglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/maximizeglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "olive/restoreglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "olive/restoreglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "olive/restoreglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "olive/restoreglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/restoreglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-shared-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "olive/closeglyph6/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph6/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph6/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph6/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph6/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph6/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph6/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph6/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "olive-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph9/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "olive-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "olive-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph19/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "olive-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/closeglyph23/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "olive-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "olive/button/00": {
+  "svg": "svg/a257.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-olive-pushbutton-normal",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "olive/button/01": {
+  "svg": "svg/a254.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-olive-pushbutton-hot",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "olive/button/02": {
+  "svg": "svg/a260.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-olive-pushbutton-pressed",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "olive/button/03": {
+  "svg": "svg/a251.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-olive-pushbutton-disabled",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "olive/button/04": {
+  "svg": "svg/a249.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-olive-pushbutton-defaulted",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "olive/checkbox13/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox13/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox16/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/checkbox25/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/00": {
+  "svg": "svg/a199.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/01": {
+  "svg": "svg/a196.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/02": {
+  "svg": "svg/a202.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/04": {
+  "svg": "svg/a209.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/05": {
+  "svg": "svg/a206.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/06": {
+  "svg": "svg/a212.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton13/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/00": {
+  "svg": "svg/a199.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/01": {
+  "svg": "svg/a196.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/02": {
+  "svg": "svg/a202.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/04": {
+  "svg": "svg/a209.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/05": {
+  "svg": "svg/a206.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/06": {
+  "svg": "svg/a212.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton16/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/00": {
+  "svg": "svg/a199.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/01": {
+  "svg": "svg/a196.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/02": {
+  "svg": "svg/a202.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/04": {
+  "svg": "svg/a209.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/05": {
+  "svg": "svg/a206.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/06": {
+  "svg": "svg/a212.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/radiobutton25/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-olive-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "olive/groupbox/00": {
+  "svg": "svg/a192.svg",
+  "size": [
+   22,
+   20
+  ],
+  "id": "dark-olive-button-groupbox-normal",
+  "sheet": [
+   22,
+   20
+  ]
+ },
+ "olive/scrollarrows/00": {
+  "svg": "svg/a323.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/01": {
+  "svg": "svg/a320.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/02": {
+  "svg": "svg/a326.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/03": {
+  "svg": "svg/a317.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/04": {
+  "svg": "svg/a323.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/05": {
+  "svg": "svg/a320.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/06": {
+  "svg": "svg/a326.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/07": {
+  "svg": "svg/a317.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/08": {
+  "svg": "svg/a312.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/09": {
+  "svg": "svg/a309.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/10": {
+  "svg": "svg/a315.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/11": {
+  "svg": "svg/a306.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/12": {
+  "svg": "svg/a312.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/13": {
+  "svg": "svg/a309.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/14": {
+  "svg": "svg/a315.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrows/15": {
+  "svg": "svg/a306.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-arrowbtn-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/00": {
+  "svg": "svg/a301.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/01": {
+  "svg": "svg/a298.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/02": {
+  "svg": "svg/a304.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/03": {
+  "svg": "svg/a295.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/04": {
+  "svg": "svg/a268.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/05": {
+  "svg": "svg/a265.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/06": {
+  "svg": "svg/a271.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/07": {
+  "svg": "svg/a262.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/08": {
+  "svg": "svg/a279.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/09": {
+  "svg": "svg/a276.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/10": {
+  "svg": "svg/a282.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/11": {
+  "svg": "svg/a273.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/12": {
+  "svg": "svg/a290.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/13": {
+  "svg": "svg/a287.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/14": {
+  "svg": "svg/a293.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphs/15": {
+  "svg": "svg/a284.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/00": {
+  "svg": "svg/a301.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/01": {
+  "svg": "svg/a298.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/02": {
+  "svg": "svg/a304.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/03": {
+  "svg": "svg/a295.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/04": {
+  "svg": "svg/a268.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/05": {
+  "svg": "svg/a265.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/06": {
+  "svg": "svg/a271.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/07": {
+  "svg": "svg/a262.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/08": {
+  "svg": "svg/a279.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/09": {
+  "svg": "svg/a276.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/10": {
+  "svg": "svg/a282.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/11": {
+  "svg": "svg/a273.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/12": {
+  "svg": "svg/a290.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/13": {
+  "svg": "svg/a287.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/14": {
+  "svg": "svg/a293.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollarrowglyphssmall/15": {
+  "svg": "svg/a284.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-olive-scrollbar-arrow-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshaftvertical/00": {
+  "svg": "svg/a349.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackvert-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshaftvertical/01": {
+  "svg": "svg/a349.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackvert-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshaftvertical/02": {
+  "svg": "svg/a351.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackvert-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshaftvertical/03": {
+  "svg": "svg/a347.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackvert-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshafthorizontal/00": {
+  "svg": "svg/a343.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackhorz-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshafthorizontal/01": {
+  "svg": "svg/a343.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackhorz-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshafthorizontal/02": {
+  "svg": "svg/a345.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackhorz-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollshafthorizontal/03": {
+  "svg": "svg/a343.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-olive-scrollbar-uppertrackhorz-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "olive/scrollthumbvertical/00": {
+  "svg": "svg/a370.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnvert-normal",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "olive/scrollthumbvertical/01": {
+  "svg": "svg/a367.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnvert-hot",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "olive/scrollthumbvertical/02": {
+  "svg": "svg/a373.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnvert-pressed",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "olive/scrollthumbvertical/03": {
+  "svg": "svg/a364.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnvert-disabled",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "olive/scrollthumbhorizontal/00": {
+  "svg": "svg/a359.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnhorz-normal",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "olive/scrollthumbhorizontal/01": {
+  "svg": "svg/a356.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnhorz-hot",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "olive/scrollthumbhorizontal/02": {
+  "svg": "svg/a362.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnhorz-pressed",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "olive/scrollthumbhorizontal/03": {
+  "svg": "svg/a353.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-olive-scrollbar-thumbbtnhorz-disabled",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "olive/scrollthumbgrippervertical/00": {
+  "svg": "svg/a339.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-grippervert-normal",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/scrollthumbgrippervertical/01": {
+  "svg": "svg/a337.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-grippervert-hot",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/scrollthumbgrippervertical/02": {
+  "svg": "svg/a342.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-grippervert-pressed",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/scrollthumbgrippervertical/03": {
+  "svg": "svg/a335.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-grippervert-disabled",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/scrollthumbgripperhorizontal/00": {
+  "svg": "svg/a331.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-gripperhorz-normal",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/scrollthumbgripperhorizontal/01": {
+  "svg": "svg/a329.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-gripperhorz-hot",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/scrollthumbgripperhorizontal/02": {
+  "svg": "svg/a334.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-gripperhorz-pressed",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/scrollthumbgripperhorizontal/03": {
+  "svg": "svg/a335.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-olive-scrollbar-gripperhorz-disabled",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "olive/resizegrip2/00": {
+  "svg": "svg/a411.svg",
+  "size": [
+   16,
+   17
+  ],
+  "id": "olive-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/resizegrip2/01": {
+  "svg": "svg/a412.svg",
+  "size": [
+   16,
+   17
+  ],
+  "id": "olive-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "olive/tabitem/00": {
+  "svg": "svg/a384.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitem/01": {
+  "svg": "svg/a381.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitem/02": {
+  "svg": "svg/a376.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitem/03": {
+  "svg": "svg/a387.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitem/04": {
+  "svg": "svg/a378.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemtop/00": {
+  "svg": "svg/a384.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemtop/01": {
+  "svg": "svg/a381.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemtop/02": {
+  "svg": "svg/a376.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemtop/03": {
+  "svg": "svg/a387.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemtop/04": {
+  "svg": "svg/a378.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemleft/00": {
+  "svg": "svg/a384.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemleft/01": {
+  "svg": "svg/a381.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemleft/02": {
+  "svg": "svg/a376.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemleft/03": {
+  "svg": "svg/a387.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemleft/04": {
+  "svg": "svg/a378.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemright/00": {
+  "svg": "svg/a384.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemright/01": {
+  "svg": "svg/a381.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemright/02": {
+  "svg": "svg/a376.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemright/03": {
+  "svg": "svg/a387.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemright/04": {
+  "svg": "svg/a378.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemboth/00": {
+  "svg": "svg/a384.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemboth/01": {
+  "svg": "svg/a381.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemboth/02": {
+  "svg": "svg/a376.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemboth/03": {
+  "svg": "svg/a387.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabitemboth/04": {
+  "svg": "svg/a378.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-olive-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabpaneedge/00": {
+  "svg": "svg/a384.svg",
+  "size": [
+   48,
+   48
+  ],
+  "id": "dark-olive-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/tabbackground/00": {
+  "svg": "svg/a384.svg",
+  "size": [
+   10,
+   600
+  ],
+  "id": "dark-olive-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "olive/progresstrack/00": {
+  "svg": "svg/a485.svg",
+  "size": [
+   9,
+   19
+  ],
+  "id": "olive-progress-bar-light",
+  "sheet": [
+   9,
+   19
+  ]
+ },
+ "olive/progresschunk/00": {
+  "svg": "svg/a491.svg",
+  "size": [
+   10,
+   12
+  ],
+  "id": "olive-progress-chunk-light",
+  "sheet": [
+   10,
+   12
+  ]
+ },
+ "olive/progresstrackvert/00": {
+  "svg": "svg/a487.svg",
+  "size": [
+   19,
+   9
+  ],
+  "id": "olive-progress-barvert-light",
+  "sheet": [
+   19,
+   9
+  ]
+ },
+ "olive/progresschunkvert/00": {
+  "svg": "svg/a497.svg",
+  "size": [
+   12,
+   10
+  ],
+  "id": "olive-progress-chunkvert-light",
+  "sheet": [
+   12,
+   10
+  ]
+ },
+ "olive/statusbackground/00": {
+  "svg": "svg/a729.svg",
+  "size": [
+   68,
+   15
+  ],
+  "id": "olive-status-pane-light",
+  "sheet": [
+   3,
+   15
+  ]
+ },
+ "olive/statuspane/00": {
+  "svg": "svg/a729.svg",
+  "size": [
+   3,
+   15
+  ],
+  "id": "olive-status-pane-light",
+  "sheet": [
+   3,
+   15
+  ]
+ },
+ "olive/listviewheader/00": {
+  "svg": "svg/a823.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "olive-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "olive/listviewheader/01": {
+  "svg": "svg/a823.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "olive-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "olive/listviewheader/02": {
+  "svg": "svg/a824.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "olive-dark-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "olive/listviewheader/03": {
+  "svg": "svg/a824.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "olive-dark-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "olive/listviewheader/04": {
+  "svg": "svg/a823.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "olive-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "olive/listviewheaderbackground/00": {
+  "svg": "svg/a823.svg",
+  "size": [
+   1,
+   17
+  ],
+  "id": "olive-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "olive/startbutton/00": {
+  "svg": "svg/a714.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "olive-start-assembled-normal",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "olive/startbutton/01": {
+  "svg": "svg/a711.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "olive-start-assembled-hot",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "olive/startbutton/02": {
+  "svg": "svg/a717.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "olive-start-assembled-pressed",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "olive/taskbarbackground/00": {
+  "svg": "svg/a771.svg",
+  "size": [
+   50,
+   30
+  ],
+  "id": "olive-taskbar-normal",
+  "sheet": [
+   50,
+   30
+  ]
+ },
+ "olive/taskbartray/00": {
+  "svg": "svg/a976.svg",
+  "size": [
+   110,
+   28
+  ],
+  "id": "olive-tray-normal",
+  "sheet": [
+   110,
+   28
+  ]
+ },
+ "olive/taskbandbutton/00": {
+  "svg": "svg/a759.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "olive-task-button-normal",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "olive/taskbandbutton/01": {
+  "svg": "svg/a753.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "olive-task-button-hot",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "olive/taskbandbutton/02": {
+  "svg": "svg/a765.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "olive-task-button-pressed",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "olive/taskbandbutton/03": {
+  "svg": "svg/a747.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "olive-task-button-disabled",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "olive/taskbandbutton/04": {
+  "svg": "svg/a765.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "olive-task-button-checked",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "olive/taskbandbutton/05": {
+  "svg": "svg/a747.svg",
+  "size": [
+   26,
+   28
+  ],
+  "id": "olive-task-button-hotchecked",
+  "sheet": [
+   26,
+   28
+  ]
+ },
+ "olive/combobutton/00": {
+  "svg": "svg/a234.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-olive-combobox-dropdownbutton-normal",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/combobutton/01": {
+  "svg": "svg/a231.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-olive-combobox-dropdownbutton-hot",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/combobutton/02": {
+  "svg": "svg/a237.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-olive-combobox-dropdownbutton-pressed",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/combobutton/03": {
+  "svg": "svg/a228.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-olive-combobox-dropdownbutton-disabled",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/fieldoutlineblue/00": {
+  "svg": "svg/a397.svg",
+  "size": [
+   14,
+   7
+  ],
+  "id": "olive-edit-edittext-normal",
+  "sheet": [
+   80,
+   23
+  ]
+ },
+ "olive/spinbuttonbackgrounddown/00": {
+  "svg": "svg/a638.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.down-normal-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/spinbuttonbackgrounddown/01": {
+  "svg": "svg/a632.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.down-hot-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/spinbuttonbackgrounddown/02": {
+  "svg": "svg/a644.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.down-pressed-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/spinbuttonbackgrounddown/03": {
+  "svg": "svg/a628.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.down-disabled-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/spinbuttonbackgroundup/00": {
+  "svg": "svg/a680.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.up-normal-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/spinbuttonbackgroundup/01": {
+  "svg": "svg/a674.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.up-hot-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/spinbuttonbackgroundup/02": {
+  "svg": "svg/a686.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.up-pressed-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/spinbuttonbackgroundup/03": {
+  "svg": "svg/a669.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "olive-spin.up-disabled-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "olive/separator/00": {
+  "svg": "svg/a614.svg",
+  "size": [
+   8,
+   5
+  ],
+  "id": "olive-light-seam",
+  "sheet": [
+   444,
+   2
+  ]
+ },
+ "silver/framecaption/00": {
+  "svg": "editable-source-archive/window-variant-geometry/mincaption-silver-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "silver/framecaption/01": {
+  "svg": "editable-source-archive/window-variant-geometry/mincaption-silver-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "silver/framecaptionmin/00": {
+  "svg": "editable-source-archive/window-variant-geometry/smallcaption-silver-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "silver/framecaptionmin/01": {
+  "svg": "editable-source-archive/window-variant-geometry/smallcaption-silver-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "silver/framemaximized/00": {
+  "svg": "editable-source-archive/window-variant-geometry/maxcaption-silver-active-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "silver/framemaximized/01": {
+  "svg": "editable-source-archive/window-variant-geometry/maxcaption-silver-inactive-geometry.svg",
+  "size": [
+   66,
+   29
+  ]
+ },
+ "silver/frameleft/00": {
+  "svg": "svg/a413.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "silver-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/frameleft/01": {
+  "svg": "svg/a414.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "silver-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/frameright/00": {
+  "svg": "svg/a413.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "silver-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/frameright/01": {
+  "svg": "svg/a414.svg",
+  "size": [
+   5,
+   31
+  ],
+  "id": "silver-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/framebottom/00": {
+  "svg": "svg/a413.svg",
+  "size": [
+   49,
+   5
+  ],
+  "id": "silver-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/framebottom/01": {
+  "svg": "svg/a414.svg",
+  "size": [
+   49,
+   5
+  ],
+  "id": "silver-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/captionbutton/00": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/captionbutton/01": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/captionbutton/02": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/captionbutton/03": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/captionbutton/04": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/captionbutton/05": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/captionbutton/06": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/captionbutton/07": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/00": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/01": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/02": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/03": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/04": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/05": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/06": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/closebutton/07": {
+  "svg": "svg/a731.svg",
+  "size": [
+   21,
+   21
+  ],
+  "id": "silver-system-actions-normal",
+  "sheet": [
+   72,
+   24
+  ]
+ },
+ "silver/minimizeglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/minimizeglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/minimizeglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/minimizeglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/minimizeglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/minimizeglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/minimizeglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/minimizeglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/minimizeglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/minimizeglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/minimizeglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/minimizeglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/minimize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/maximizeglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/maximizeglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/maximizeglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/maximizeglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/maximizeglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/maximize-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph6/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph6/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph6/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph6/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph6/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph6/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph6/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph6/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   6,
+   6
+  ]
+ },
+ "silver/restoreglyph9/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph9/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph9/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph9/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph9/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph9/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph9/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph9/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   9,
+   9
+  ]
+ },
+ "silver/restoreglyph/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   13,
+   13
+  ]
+ },
+ "silver/restoreglyph19/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph19/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph19/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph19/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph19/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph19/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph19/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph19/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   19,
+   19
+  ]
+ },
+ "silver/restoreglyph23/00": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph23/01": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph23/02": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph23/03": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph23/04": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph23/05": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph23/06": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/restoreglyph23/07": {
+  "svg": "editable-source-archive/caption-glyphs/restore-silver-geometry.svg",
+  "size": [
+   23,
+   23
+  ]
+ },
+ "silver/closeglyph6/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph6/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph6/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph6/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph6/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph6/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph6/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph6/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   6,
+   6
+  ],
+  "id": "silver-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph9/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "silver-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "silver-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph19/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   19,
+   19
+  ],
+  "id": "silver-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/00": {
+  "svg": "svg/a461.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-light-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/01": {
+  "svg": "svg/a462.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-light-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/02": {
+  "svg": "svg/a463.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-light-nav-forward-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/03": {
+  "svg": "svg/a464.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-light-nav-forward-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/04": {
+  "svg": "svg/a465.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-light-nav-up-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/05": {
+  "svg": "svg/a466.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-light-nav-up-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/06": {
+  "svg": "svg/a461.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-dark-nav-back-normal",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/closeglyph23/07": {
+  "svg": "svg/a467.svg",
+  "size": [
+   23,
+   23
+  ],
+  "id": "silver-dark-nav-back-disabled",
+  "sheet": [
+   26,
+   26
+  ]
+ },
+ "silver/button/00": {
+  "svg": "svg/a258.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-silver-pushbutton-normal",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "silver/button/01": {
+  "svg": "svg/a255.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-silver-pushbutton-hot",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "silver/button/02": {
+  "svg": "svg/a261.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-silver-pushbutton-pressed",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "silver/button/03": {
+  "svg": "svg/a252.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-silver-pushbutton-disabled",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "silver/button/04": {
+  "svg": "svg/a250.svg",
+  "size": [
+   20,
+   23
+  ],
+  "id": "dark-silver-pushbutton-defaulted",
+  "sheet": [
+   20,
+   23
+  ]
+ },
+ "silver/checkbox13/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox13/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox16/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/00": {
+  "svg": "svg/a181.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/01": {
+  "svg": "svg/a180.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/02": {
+  "svg": "svg/a182.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/03": {
+  "svg": "svg/a179.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/04": {
+  "svg": "svg/a189.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/05": {
+  "svg": "svg/a188.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/06": {
+  "svg": "svg/a190.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/07": {
+  "svg": "svg/a187.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/08": {
+  "svg": "svg/a185.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-mixed-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/09": {
+  "svg": "svg/a184.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-mixed-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/10": {
+  "svg": "svg/a186.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-mixed-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/checkbox25/11": {
+  "svg": "svg/a183.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-checkbox-mixed-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/00": {
+  "svg": "svg/a200.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/01": {
+  "svg": "svg/a197.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/02": {
+  "svg": "svg/a203.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/04": {
+  "svg": "svg/a210.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/05": {
+  "svg": "svg/a207.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/06": {
+  "svg": "svg/a213.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton13/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   13,
+   13
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/00": {
+  "svg": "svg/a200.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/01": {
+  "svg": "svg/a197.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/02": {
+  "svg": "svg/a203.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/04": {
+  "svg": "svg/a210.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/05": {
+  "svg": "svg/a207.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/06": {
+  "svg": "svg/a213.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton16/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   16,
+   16
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/00": {
+  "svg": "svg/a200.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-checked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/01": {
+  "svg": "svg/a197.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-checked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/02": {
+  "svg": "svg/a203.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-checked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/03": {
+  "svg": "svg/a194.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-checked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/04": {
+  "svg": "svg/a210.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-normal",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/05": {
+  "svg": "svg/a207.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-hot",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/06": {
+  "svg": "svg/a213.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-pressed",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/radiobutton25/07": {
+  "svg": "svg/a204.svg",
+  "size": [
+   25,
+   25
+  ],
+  "id": "dark-silver-button-radiobutton-unchecked-disabled",
+  "sheet": [
+   13,
+   13
+  ]
+ },
+ "silver/groupbox/00": {
+  "svg": "svg/a193.svg",
+  "size": [
+   22,
+   20
+  ],
+  "id": "dark-silver-button-groupbox-normal",
+  "sheet": [
+   22,
+   20
+  ]
+ },
+ "silver/scrollarrows/00": {
+  "svg": "svg/a324.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/01": {
+  "svg": "svg/a321.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/02": {
+  "svg": "svg/a327.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/03": {
+  "svg": "svg/a318.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/04": {
+  "svg": "svg/a324.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/05": {
+  "svg": "svg/a321.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/06": {
+  "svg": "svg/a327.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/07": {
+  "svg": "svg/a318.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/08": {
+  "svg": "svg/a313.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/09": {
+  "svg": "svg/a310.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/10": {
+  "svg": "svg/a316.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/11": {
+  "svg": "svg/a307.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/12": {
+  "svg": "svg/a313.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/13": {
+  "svg": "svg/a310.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/14": {
+  "svg": "svg/a316.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrows/15": {
+  "svg": "svg/a307.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-arrowbtn-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/00": {
+  "svg": "svg/a302.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/01": {
+  "svg": "svg/a299.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/02": {
+  "svg": "svg/a305.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/03": {
+  "svg": "svg/a296.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/04": {
+  "svg": "svg/a269.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/05": {
+  "svg": "svg/a266.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/06": {
+  "svg": "svg/a272.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/07": {
+  "svg": "svg/a263.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/08": {
+  "svg": "svg/a280.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/09": {
+  "svg": "svg/a277.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/10": {
+  "svg": "svg/a283.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/11": {
+  "svg": "svg/a274.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/12": {
+  "svg": "svg/a291.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/13": {
+  "svg": "svg/a288.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/14": {
+  "svg": "svg/a294.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphs/15": {
+  "svg": "svg/a285.svg",
+  "size": [
+   9,
+   9
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/00": {
+  "svg": "svg/a302.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/01": {
+  "svg": "svg/a299.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/02": {
+  "svg": "svg/a305.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/03": {
+  "svg": "svg/a296.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-up-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/04": {
+  "svg": "svg/a269.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/05": {
+  "svg": "svg/a266.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/06": {
+  "svg": "svg/a272.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/07": {
+  "svg": "svg/a263.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-down-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/08": {
+  "svg": "svg/a280.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/09": {
+  "svg": "svg/a277.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/10": {
+  "svg": "svg/a283.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/11": {
+  "svg": "svg/a274.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-left-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/12": {
+  "svg": "svg/a291.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/13": {
+  "svg": "svg/a288.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/14": {
+  "svg": "svg/a294.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollarrowglyphssmall/15": {
+  "svg": "svg/a285.svg",
+  "size": [
+   7,
+   7
+  ],
+  "id": "dark-silver-scrollbar-arrow-right-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshaftvertical/00": {
+  "svg": "svg/a350.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackvert-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshaftvertical/01": {
+  "svg": "svg/a350.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackvert-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshaftvertical/02": {
+  "svg": "svg/a352.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackvert-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshaftvertical/03": {
+  "svg": "svg/a348.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackvert-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshafthorizontal/00": {
+  "svg": "svg/a344.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackhorz-normal",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshafthorizontal/01": {
+  "svg": "svg/a344.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackhorz-hot",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshafthorizontal/02": {
+  "svg": "svg/a346.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackhorz-pressed",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollshafthorizontal/03": {
+  "svg": "svg/a344.svg",
+  "size": [
+   17,
+   17
+  ],
+  "id": "dark-silver-scrollbar-uppertrackhorz-disabled",
+  "sheet": [
+   17,
+   17
+  ]
+ },
+ "silver/scrollthumbvertical/00": {
+  "svg": "svg/a371.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnvert-normal",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "silver/scrollthumbvertical/01": {
+  "svg": "svg/a368.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnvert-hot",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "silver/scrollthumbvertical/02": {
+  "svg": "svg/a374.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnvert-pressed",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "silver/scrollthumbvertical/03": {
+  "svg": "svg/a365.svg",
+  "size": [
+   15,
+   22
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnvert-disabled",
+  "sheet": [
+   15,
+   22
+  ]
+ },
+ "silver/scrollthumbhorizontal/00": {
+  "svg": "svg/a360.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnhorz-normal",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "silver/scrollthumbhorizontal/01": {
+  "svg": "svg/a357.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnhorz-hot",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "silver/scrollthumbhorizontal/02": {
+  "svg": "svg/a363.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnhorz-pressed",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "silver/scrollthumbhorizontal/03": {
+  "svg": "svg/a354.svg",
+  "size": [
+   22,
+   15
+  ],
+  "id": "dark-silver-scrollbar-thumbbtnhorz-disabled",
+  "sheet": [
+   22,
+   15
+  ]
+ },
+ "silver/scrollthumbgrippervertical/00": {
+  "svg": "svg/a340.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-grippervert-normal",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/scrollthumbgrippervertical/01": {
+  "svg": "svg/a340.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-grippervert-hot",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/scrollthumbgrippervertical/02": {
+  "svg": "svg/a340.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-grippervert-pressed",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/scrollthumbgrippervertical/03": {
+  "svg": "svg/a335.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-grippervert-disabled",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/scrollthumbgripperhorizontal/00": {
+  "svg": "svg/a332.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-gripperhorz-normal",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/scrollthumbgripperhorizontal/01": {
+  "svg": "svg/a332.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-gripperhorz-hot",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/scrollthumbgripperhorizontal/02": {
+  "svg": "svg/a332.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-gripperhorz-pressed",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/scrollthumbgripperhorizontal/03": {
+  "svg": "svg/a335.svg",
+  "size": [
+   8,
+   8
+  ],
+  "id": "dark-silver-scrollbar-gripperhorz-disabled",
+  "sheet": [
+   8,
+   8
+  ]
+ },
+ "silver/resizegrip2/00": {
+  "svg": "svg/a413.svg",
+  "size": [
+   16,
+   17
+  ],
+  "id": "silver-light-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/resizegrip2/01": {
+  "svg": "svg/a414.svg",
+  "size": [
+   16,
+   17
+  ],
+  "id": "silver-dark-frame",
+  "sheet": [
+   450,
+   260
+  ]
+ },
+ "silver/tabitem/00": {
+  "svg": "svg/a385.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitem/01": {
+  "svg": "svg/a382.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitem/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitem/03": {
+  "svg": "svg/a388.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitem/04": {
+  "svg": "svg/a379.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemtop/00": {
+  "svg": "svg/a385.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemtop/01": {
+  "svg": "svg/a382.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemtop/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemtop/03": {
+  "svg": "svg/a388.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemtop/04": {
+  "svg": "svg/a379.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemleft/00": {
+  "svg": "svg/a385.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemleft/01": {
+  "svg": "svg/a382.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemleft/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemleft/03": {
+  "svg": "svg/a388.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemleft/04": {
+  "svg": "svg/a379.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemright/00": {
+  "svg": "svg/a385.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemright/01": {
+  "svg": "svg/a382.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemright/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemright/03": {
+  "svg": "svg/a388.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemright/04": {
+  "svg": "svg/a379.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemboth/00": {
+  "svg": "svg/a385.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemboth/01": {
+  "svg": "svg/a382.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-hot",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemboth/02": {
+  "svg": "svg/a375.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-disabled",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemboth/03": {
+  "svg": "svg/a388.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-selected",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabitemboth/04": {
+  "svg": "svg/a379.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "dark-silver-tab-tabitem-focused",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabpaneedge/00": {
+  "svg": "svg/a385.svg",
+  "size": [
+   48,
+   48
+  ],
+  "id": "dark-silver-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/tabbackground/00": {
+  "svg": "svg/a385.svg",
+  "size": [
+   10,
+   600
+  ],
+  "id": "dark-silver-tab-tabitem-normal",
+  "sheet": [
+   18,
+   18
+  ]
+ },
+ "silver/progresstrack/00": {
+  "svg": "svg/a485.svg",
+  "size": [
+   9,
+   19
+  ],
+  "id": "silver-progress-bar-light",
+  "sheet": [
+   9,
+   19
+  ]
+ },
+ "silver/progresschunk/00": {
+  "svg": "svg/a493.svg",
+  "size": [
+   10,
+   12
+  ],
+  "id": "silver-progress-chunk-light",
+  "sheet": [
+   10,
+   12
+  ]
+ },
+ "silver/progresstrackvert/00": {
+  "svg": "svg/a487.svg",
+  "size": [
+   19,
+   9
+  ],
+  "id": "silver-progress-barvert-light",
+  "sheet": [
+   19,
+   9
+  ]
+ },
+ "silver/progresschunkvert/00": {
+  "svg": "svg/a499.svg",
+  "size": [
+   12,
+   10
+  ],
+  "id": "silver-progress-chunkvert-light",
+  "sheet": [
+   12,
+   10
+  ]
+ },
+ "silver/statusbackground/00": {
+  "svg": "svg/a729.svg",
+  "size": [
+   68,
+   15
+  ],
+  "id": "silver-status-pane-light",
+  "sheet": [
+   3,
+   15
+  ]
+ },
+ "silver/statuspane/00": {
+  "svg": "svg/a729.svg",
+  "size": [
+   3,
+   15
+  ],
+  "id": "silver-status-pane-light",
+  "sheet": [
+   3,
+   15
+  ]
+ },
+ "silver/listviewheader/00": {
+  "svg": "svg/a825.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "silver-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "silver/listviewheader/01": {
+  "svg": "svg/a825.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "silver-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "silver/listviewheader/02": {
+  "svg": "svg/a826.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "silver-dark-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "silver/listviewheader/03": {
+  "svg": "svg/a826.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "silver-dark-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "silver/listviewheader/04": {
+  "svg": "svg/a825.svg",
+  "size": [
+   18,
+   18
+  ],
+  "id": "silver-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "silver/listviewheaderbackground/00": {
+  "svg": "svg/a825.svg",
+  "size": [
+   1,
+   17
+  ],
+  "id": "silver-light-toolbar",
+  "sheet": [
+   16,
+   64
+  ]
+ },
+ "silver/startbutton/00": {
+  "svg": "svg/a715.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "silver-start-assembled-normal",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "silver/startbutton/01": {
+  "svg": "svg/a712.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "silver-start-assembled-hot",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "silver/startbutton/02": {
+  "svg": "svg/a718.svg",
+  "size": [
+   99,
+   33
+  ],
+  "id": "silver-start-assembled-pressed",
+  "sheet": [
+   99,
+   33
+  ]
+ },
+ "silver/taskbarbackground/00": {
+  "svg": "svg/a773.svg",
+  "size": [
+   50,
+   30
+  ],
+  "id": "silver-taskbar-normal",
+  "sheet": [
+   50,
+   30
+  ]
+ },
+ "silver/taskbartray/00": {
+  "svg": "svg/a978.svg",
+  "size": [
+   110,
+   28
+  ],
+  "id": "silver-tray-normal",
+  "sheet": [
+   110,
+   28
+  ]
+ },
+ "silver/taskbandbutton/00": {
+  "svg": "svg/a761.svg",
+  "size": [
+   27,
+   28
+  ],
+  "id": "silver-task-button-normal",
+  "sheet": [
+   27,
+   28
+  ]
+ },
+ "silver/taskbandbutton/01": {
+  "svg": "svg/a755.svg",
+  "size": [
+   27,
+   28
+  ],
+  "id": "silver-task-button-hot",
+  "sheet": [
+   27,
+   28
+  ]
+ },
+ "silver/taskbandbutton/02": {
+  "svg": "svg/a767.svg",
+  "size": [
+   27,
+   28
+  ],
+  "id": "silver-task-button-pressed",
+  "sheet": [
+   27,
+   28
+  ]
+ },
+ "silver/taskbandbutton/03": {
+  "svg": "svg/a749.svg",
+  "size": [
+   27,
+   28
+  ],
+  "id": "silver-task-button-disabled",
+  "sheet": [
+   27,
+   28
+  ]
+ },
+ "silver/taskbandbutton/04": {
+  "svg": "svg/a767.svg",
+  "size": [
+   27,
+   28
+  ],
+  "id": "silver-task-button-checked",
+  "sheet": [
+   27,
+   28
+  ]
+ },
+ "silver/taskbandbutton/05": {
+  "svg": "svg/a749.svg",
+  "size": [
+   27,
+   28
+  ],
+  "id": "silver-task-button-hotchecked",
+  "sheet": [
+   27,
+   28
+  ]
+ },
+ "silver/combobutton/00": {
+  "svg": "svg/a235.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-silver-combobox-dropdownbutton-normal",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/combobutton/01": {
+  "svg": "svg/a232.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-silver-combobox-dropdownbutton-hot",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/combobutton/02": {
+  "svg": "svg/a238.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-silver-combobox-dropdownbutton-pressed",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/combobutton/03": {
+  "svg": "svg/a229.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "dark-silver-combobox-dropdownbutton-disabled",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/fieldoutlineblue/00": {
+  "svg": "svg/a398.svg",
+  "size": [
+   14,
+   7
+  ],
+  "id": "silver-edit-edittext-normal",
+  "sheet": [
+   80,
+   23
+  ]
+ },
+ "silver/spinbuttonbackgrounddown/00": {
+  "svg": "svg/a640.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.down-normal-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/spinbuttonbackgrounddown/01": {
+  "svg": "svg/a634.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.down-hot-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/spinbuttonbackgrounddown/02": {
+  "svg": "svg/a646.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.down-pressed-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/spinbuttonbackgrounddown/03": {
+  "svg": "svg/a628.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.down-disabled-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/spinbuttonbackgroundup/00": {
+  "svg": "svg/a682.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.up-normal-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/spinbuttonbackgroundup/01": {
+  "svg": "svg/a676.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.up-hot-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/spinbuttonbackgroundup/02": {
+  "svg": "svg/a688.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.up-pressed-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/spinbuttonbackgroundup/03": {
+  "svg": "svg/a671.svg",
+  "size": [
+   15,
+   16
+  ],
+  "id": "silver-spin.up-disabled-light",
+  "sheet": [
+   15,
+   16
+  ]
+ },
+ "silver/separator/00": {
+  "svg": "svg/a614.svg",
+  "size": [
+   8,
+   5
+  ],
+  "id": "silver-light-seam",
+  "sheet": [
+   444,
+   2
+  ]
+ }
+}
