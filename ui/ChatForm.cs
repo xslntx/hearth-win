@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
@@ -38,6 +38,9 @@ namespace Hearth.UI
         private readonly GlossButton attach = new GlossButton();
         private readonly GlossButton nudge = new GlossButton();
         private readonly GlossButton details = new GlossButton();
+        private readonly GlossButton doodle = new GlossButton();
+        private readonly InkPad ink = new InkPad();
+        private readonly ToolTip tips = new ToolTip();
         private readonly GlossButton call = new GlossButton();
         public event EventHandler CallRequested;
         private readonly Timer tick = new Timer();
@@ -183,24 +186,48 @@ namespace Hearth.UI
                 using (Pen p = new Pen(Luna.Border)) e.Graphics.DrawLine(p, 0, 0, composerPanel.Width, 0);
             });
 
-            emoji.Text = "Emoticons";
-            attach.Text = "Send file";
-            nudge.Text = "Nudge";
+            // Toolbar glyphs instead of words: the pictures are drawn in code (Glyphs), the tooltip keeps them
+            // discoverable, and the row stays the same height as before.
+            emoji.Text = "";
+            attach.Text = "";
+            nudge.Text = "";
             send.Text = "Send";
-            emoji.Size = new Size(74, 22);
-            attach.Size = new Size(68, 22);
-            nudge.Size = new Size(56, 22);
+            emoji.Glyph = Glyphs.Smiley();
+            attach.Glyph = Glyphs.Clip();
+            nudge.Glyph = Glyphs.Hand();
+            emoji.Size = new Size(28, 22);
+            attach.Size = new Size(28, 22);
+            nudge.Size = new Size(28, 22);
             emoji.Location = new Point(8, 6);
-            attach.Location = new Point(86, 6);
-            nudge.Location = new Point(158, 6);
+            attach.Location = new Point(40, 6);
+            nudge.Location = new Point(72, 6);
             emoji.Click += new EventHandler(ShowEmoji);
             attach.Click += new EventHandler(PickFile);
             nudge.Click += new EventHandler(SendNudge);
-            call.Text = "Call";
-            call.Green = true;
-            call.Size = new Size(64, 22);
-            call.Location = new Point(220, 6);
+            call.Text = "";
+            call.Glyph = Glyphs.Phone();
+            call.Green = false;
+            call.Size = new Size(28, 22);
+            call.Location = new Point(104, 6);
             call.Click += new EventHandler(delegate { if (CallRequested != null) CallRequested(this, EventArgs.Empty); });
+
+            doodle.Text = "";
+            doodle.Glyph = Glyphs.Pen();
+            doodle.Size = new Size(28, 22);
+            doodle.Location = new Point(136, 6);
+            doodle.Click += new EventHandler(delegate
+            {
+                ink.Visible = !ink.Visible;
+                input.Visible = !ink.Visible;
+                if (ink.Visible) { ink.Focus(); Notice("Draw with the mouse, then press Send."); }
+                else input.Focus();
+            });
+
+            tips.SetToolTip(emoji, "Emoticons");
+            tips.SetToolTip(attach, "Send a file");
+            tips.SetToolTip(nudge, "Nudge");
+            tips.SetToolTip(call, "Call");
+            tips.SetToolTip(doodle, "Doodle: draw and send a picture");
 
             input.Location = new Point(8, 34);
             input.Size = new Size(composerPanel.Width - 100, 56);
@@ -215,10 +242,15 @@ namespace Hearth.UI
             send.Location = new Point(composerPanel.Width - 84, 34);
             send.Anchor = AnchorStyles.Right | AnchorStyles.Top | AnchorStyles.Bottom;
             send.Click += new EventHandler(delegate { DoSend(); });
+            ink.Bounds = input.Bounds;
+            ink.Anchor = input.Anchor;
+            ink.Visible = false;
             composerPanel.Controls.Add(emoji);
             composerPanel.Controls.Add(attach);
             composerPanel.Controls.Add(nudge);
             composerPanel.Controls.Add(call);
+            composerPanel.Controls.Add(doodle);
+            composerPanel.Controls.Add(ink);
             composerPanel.Controls.Add(input);
             composerPanel.Controls.Add(send);
 
@@ -472,11 +504,7 @@ namespace Hearth.UI
                 ActiveCall ac = session.CallIn(RoomId);
                 t = ac != null && ac.Participants.Count > 0 ? "Join call" : "Call";
             }
-            if (call.Text != t)
-            {
-                call.Text = t;
-                call.Width = S(t.Length > 4 ? 72 : 60);
-            }
+            if (tips.GetToolTip(call) != t) tips.SetToolTip(call, t);
         }
 
         private void OnTick(object sender, EventArgs e)
@@ -584,6 +612,17 @@ namespace Hearth.UI
 
         private void DoSend()
         {
+            // Doodle mode: Send uploads the drawing instead of the (hidden) text box.
+            if (ink.Visible)
+            {
+                if (ink.Empty) { Notice("Nothing drawn yet."); return; }
+                string drawing;
+                try { drawing = ink.SavePng(); }
+                catch (Exception ex) { Notice("Could not save the drawing: " + ex.Message); return; }
+                ink.Clear();
+                UploadFiles(new string[] { drawing });
+                return;
+            }
             string text = input.Text.Trim();
             if (text.Length == 0) return;
             string room = RoomId;
@@ -983,3 +1022,4 @@ namespace Hearth.UI
         }
     }
 }
+
